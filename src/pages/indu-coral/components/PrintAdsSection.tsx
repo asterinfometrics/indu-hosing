@@ -16,9 +16,44 @@ import adCrop8 from '@/assets/indu-coral/print-ads/ad-crop-8.webp';
 import adCrop9 from '@/assets/indu-coral/print-ads/ad-crop-9.webp';
 import adCrop10 from '@/assets/indu-coral/print-ads/ad-crop-10.webp';
 import adCrop11 from '@/assets/indu-coral/print-ads/ad-crop-11.webp';
+import oct28 from '@/assets/indu-coral/print-ads/oct28.webp'
 import PrintAdLightbox, { PrintAdModalItem } from './PrintAdLightbox';
 
 const printAds: PrintAdModalItem[] = [
+  {
+    id: 'ad-14-Nov-2026',
+    date: '14 November 2026',
+    shortDate: '14 Nov',
+    publication: 'The Hindu',
+    publications: ['The Hindu', 'The Times of India'],
+    files: ['hindu 160626.pdf', 'toi 160626.pdf'],
+    title: 'Indu Coral — Exclusive Launch Preview',
+    thumbnail: adCrop10,
+    popupImage: adCrop10,
+  },
+  {
+    id: 'ad-28-Oct-2026',
+    date: '28 October 2026',
+    shortDate: '14 Oct',
+    publication: 'The Hindu',
+    publications: ['The Hindu', 'The Times of India'],
+    files: ['hindu 160626.pdf', 'toi 160626.pdf'],
+    title: 'Indu Coral — Exclusive Launch Preview',
+    thumbnail: oct28,
+    popupImage: oct28,
+
+  },
+  {
+    id: 'ad-24-Oct-2026',
+    date: '24 October 2026',
+    shortDate: '24 Oct',
+    publication: 'The Hindu',
+    publications: ['The Hindu', 'The Times of India'],
+    files: ['hindu 160626.pdf', 'toi 160626.pdf'],
+    title: 'Indu Coral — Exclusive Launch Preview',
+    thumbnail: adCrop11,
+    popupImage: adCrop11,
+  },
   {
     id: 'ad-10-oct-2026',
     date: '10 October 2026',
@@ -117,28 +152,6 @@ const printAds: PrintAdModalItem[] = [
     title: 'Indu Coral — Exclusive Launch Preview',
     thumbnail: adCrop9,
     popupImage: adCrop9,
-  },
-  {
-    id: 'ad-14-Nov-2026',
-    date: '14 November 2026',
-    shortDate: '14 Nov',
-    publication: 'The Hindu',
-    publications: ['The Hindu', 'The Times of India'],
-    files: ['hindu 160626.pdf', 'toi 160626.pdf'],
-    title: 'Indu Coral — Exclusive Launch Preview',
-    thumbnail: adCrop10,
-    popupImage: adCrop10,
-  },
-  {
-    id: 'ad-24-Oct-2026',
-    date: '24 October 2026',
-    shortDate: '24 Oct',
-    publication: 'The Hindu',
-    publications: ['The Hindu', 'The Times of India'],
-    files: ['hindu 160626.pdf', 'toi 160626.pdf'],
-    title: 'Indu Coral — Exclusive Launch Preview',
-    thumbnail: adCrop11,
-    popupImage: adCrop11,
   },
 ];
 
