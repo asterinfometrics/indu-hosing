@@ -3,8 +3,8 @@
 import React, { useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import { ArrowRight } from 'lucide-react';
-import vismayaImg from '@/assets/gallery/Image.webp';
-import beachHavenImg from '@/assets/gallery/Image (1).webp';
+import vismayaImg from '@/assets/Upcoming project/Vismaya.png';
+import beachHavenImg from '@/assets/Upcoming project/beach haven.png';
 import '@/components/VisionMission.css';
 import './UpcomingProjectsSection.css';
 
@@ -67,7 +67,7 @@ export const UpcomingProjectsSection: React.FC = () => {
           <h1 className="vm-title">Coming soon from Indu Housing</h1>
 
           <p className="upcoming-subtitle">
-            Two new projects on plan in Besant Nagar and Thiruvanmiyur.
+            Two new residential projects in Besant Nagar and Thiruvanmiyur.
           </p>
 
           {/* Filter Pills */}
@@ -79,7 +79,7 @@ export const UpcomingProjectsSection: React.FC = () => {
               className={`upcoming-filter-btn ${activeFilter === 'all' ? 'active' : ''}`}
               onClick={() => setActiveFilter('all')}
             >
-              All ({upcomingProjects.length})
+              VISMAYA
             </button>
             <button
               type="button"
@@ -88,7 +88,7 @@ export const UpcomingProjectsSection: React.FC = () => {
               className={`upcoming-filter-btn ${activeFilter === 'launching-soon' ? 'active' : ''}`}
               onClick={() => setActiveFilter('launching-soon')}
             >
-              Launching Soon
+              BEACH HAVEN
             </button>
           </div>
         </div>
