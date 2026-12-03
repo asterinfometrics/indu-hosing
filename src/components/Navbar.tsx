@@ -82,6 +82,7 @@ export const Navbar = ({ activePage }: NavbarProps) => {
           : pathname.startsWith('/career') || pathname.startsWith('/Career')
             ? 'career'
             : pathname.startsWith('/indu-coral') ||
+              pathname.startsWith('/upcoming-projects') ||
               pathname.startsWith('/completed-projects')
               ? 'projects'
               : 'home');
@@ -158,6 +159,14 @@ export const Navbar = ({ activePage }: NavbarProps) => {
                   onClick={() => setIsProjectsOpen(false)}
                 >
                   Ongoing Projects
+                </Link>
+
+                <Link
+                  href="/upcoming-projects"
+                  className="dropdown-link"
+                  onClick={() => setIsProjectsOpen(false)}
+                >
+                  Upcoming Projects
                 </Link>
 
                 <Link
@@ -296,6 +305,14 @@ export const Navbar = ({ activePage }: NavbarProps) => {
             onClick={() => setMobileMenuOpen(false)}
           >
             Ongoing Projects
+          </Link>
+
+          <Link
+            href="/upcoming-projects"
+            className={`mobile-nav-link ${pathname.startsWith('/upcoming-projects') ? 'active' : ''}`}
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            Upcoming Projects
           </Link>
 
           <Link
