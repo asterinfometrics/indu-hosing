@@ -16,10 +16,22 @@ import adCrop8 from '@/assets/indu-coral/print-ads/ad-crop-8.webp';
 import adCrop9 from '@/assets/indu-coral/print-ads/ad-crop-9.webp';
 import adCrop10 from '@/assets/indu-coral/print-ads/ad-crop-10.webp';
 import adCrop11 from '@/assets/indu-coral/print-ads/ad-crop-11.webp';
-import oct28 from '@/assets/indu-coral/print-ads/oct28.webp'
+import oct28 from '@/assets/indu-coral/print-ads/oct28.webp';
+import adCrop12 from '@/assets/indu-coral/print-ads/Dec12.jpeg';
 import PrintAdLightbox, { PrintAdModalItem } from './PrintAdLightbox';
 
 const printAds: PrintAdModalItem[] = [
+  {
+    id: 'ad-12-Dec-2026',
+    date: '12 December 2026',
+    shortDate: '12 Dec',
+    publication: 'The Hindu',
+    publications: ['The Hindu', 'The Times of India'],
+    files: ['hindu 160626.pdf', 'toi 160626.pdf'],
+    title: 'Indu Coral — Exclusive Launch Preview',
+    thumbnail: adCrop12,
+    popupImage: adCrop12,
+  },
   {
     id: 'ad-14-Nov-2026',
     date: '14 November 2026',
@@ -41,7 +53,6 @@ const printAds: PrintAdModalItem[] = [
     title: 'Indu Coral — Exclusive Launch Preview',
     thumbnail: oct28,
     popupImage: oct28,
-
   },
   {
     id: 'ad-24-Oct-2026',

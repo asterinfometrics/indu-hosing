@@ -5,11 +5,17 @@ import React, { useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import './ConstructionUpdates.css';
 
-import octImg from '../../../assets/indu-coral/construction/Nov1.webp';
-import sepImg from '../../../assets/indu-coral/construction/Nov2.webp';
-import augImg from '../../../assets/indu-coral/construction/Nov3.webp';
-import julImg from '../../../assets/indu-coral/construction/Nov4.webp';
-import junImg from '../../../assets/indu-coral/construction/Nov5.webp';
+import DecImg1 from '../../../assets/indu-coral/construction/Dec1.webp';
+import DecImg2 from '../../../assets/indu-coral/construction/Dec2.webp';
+import DecImg3 from '../../../assets/indu-coral/construction/Dec3.webp';
+import DecImg4 from '../../../assets/indu-coral/construction/Dec4.webp';
+import DecImg5 from '../../../assets/indu-coral/construction/Dec5.webp';
+
+import popup11 from '../../../assets/indu-coral/construction/Dec1_popup.webp';
+import popup12 from '../../../assets/indu-coral/construction/Dec2_popup.webp';
+import popup13 from '../../../assets/indu-coral/construction/Dec3_popup.webp';
+import popup14 from '../../../assets/indu-coral/construction/Dec4_popup.webp';
+import popup15 from '../../../assets/indu-coral/construction/Dec5_popup.webp';
 
 import popup1 from '../../../assets/indu-coral/construction/Nov1_popup.webp';
 import popup2 from '../../../assets/indu-coral/construction/Nov2_popup.webp';
@@ -18,11 +24,11 @@ import popup4 from '../../../assets/indu-coral/construction/Nov4_popup.webp';
 import popup5 from '../../../assets/indu-coral/construction/Nov5_popup.webp';
 
 
-import popup6 from '../../../assets/indu-coral/construction/1Oct_popup.png';
-import popup7 from '../../../assets/indu-coral/construction/2sep_popup.png';
-import popup8 from '../../../assets/indu-coral/construction/3Aug_popup.png';
-import popup9 from '../../../assets/indu-coral/construction/4july_popup.png';
-import popup10 from '../../../assets/indu-coral/construction/5june_popup.png';
+import popup6 from '../../../assets/indu-coral/construction/1Oct_popup.webp';
+import popup7 from '../../../assets/indu-coral/construction/2sep_popup.webp';
+import popup8 from '../../../assets/indu-coral/construction/3Aug_popup.webp';
+import popup9 from '../../../assets/indu-coral/construction/4july_popup.webp';
+import popup10 from '../../../assets/indu-coral/construction/5june_popup.webp';
 
 import GalleryLightbox, { LightboxPhoto } from './GalleryLightbox';
 
@@ -38,17 +44,57 @@ interface UpdateItem {
 
 const updates: UpdateItem[] = [
   {
+    id: 'dec-2026-1',
+    image: DecImg1,
+    popupImage: popup11,
+    month: 'December 2026',
+    subtitle: 'Construction Progress',
+    title: 'December 2026',
+    isLatest: true,
+  },
+  {
+    id: 'dec-2026-2',
+    image: DecImg2,
+    popupImage: popup12,
+    month: 'December 2026',
+    subtitle: 'Construction Progress',
+    title: 'December 2026',
+  },
+  {
+    id: 'dec-2026-3',
+    image: DecImg3,
+    popupImage: popup13,
+    month: 'December 2026',
+    subtitle: 'Construction Progress',
+    title: 'December 2026',
+  },
+  {
+    id: 'dec-2026-4',
+    image: DecImg4,
+    popupImage: popup14,
+    month: 'December 2026',
+    subtitle: 'Construction Progress',
+    title: 'December 2026',
+  },
+  {
+    id: 'dec-2026-5',
+    image: DecImg5,
+    popupImage: popup15,
+    month: 'December 2026',
+    subtitle: 'Construction Progress',
+    title: 'December 2026',
+  },
+
+  // Only shows in popup (no card on the page grid)
+  {
     id: 'nov-2026-1',
-    image: octImg,
     popupImage: popup1,
     month: 'November 2026',
     subtitle: 'Construction Progress',
     title: 'November 2026',
-    isLatest: true,
   },
   {
     id: 'nov-2026-2',
-    image: sepImg,
     popupImage: popup2,
     month: 'November 2026',
     subtitle: 'Construction Progress',
@@ -56,7 +102,6 @@ const updates: UpdateItem[] = [
   },
   {
     id: 'nov-2026-3',
-    image: augImg,
     popupImage: popup3,
     month: 'November 2026',
     subtitle: 'Construction Progress',
@@ -64,7 +109,6 @@ const updates: UpdateItem[] = [
   },
   {
     id: 'nov-2026-4',
-    image: julImg,
     popupImage: popup4,
     month: 'November 2026',
     subtitle: 'Construction Progress',
@@ -72,14 +116,11 @@ const updates: UpdateItem[] = [
   },
   {
     id: 'nov-2026-5',
-    image: junImg,
     popupImage: popup5,
     month: 'November 2026',
     subtitle: 'Construction Progress',
     title: 'November 2026',
   },
-
-  // Only shows in popup (no card on the page grid)
   {
     id: 'oct-2026',
     popupImage: popup6,
@@ -154,7 +195,7 @@ export const ConstructionUpdates: React.FC = () => {
           </p>
 
           <div className="construction-last-updated">
-            Last updated: November 2026
+            Last updated: December 2026
           </div>
         </div>
 
